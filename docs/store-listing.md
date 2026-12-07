@@ -105,11 +105,12 @@ About 2,700 chars, which leaves room for festival lines (see below).
 Play shows this as plain text. Don't use `**bold**` or `#` headings.
 
 ```
-🙏 What's new in Mantrika
-• Dark mode for early-morning and night-time jaap
-• Rate and share Mantrika from Settings
-• Fixed "1 malas" wording and other small bugs
-• Smoother counting and better stability
+🙏 What's new in Mantrika 1.2
+• 72 mantras: Gayatris, Navagraha, Hanuman, Devi and more
+• Ekadashi, Purnima and festival reminders with a mantra for the day
+• Streak protection: a gentle evening nudge before your streak ends
+• Home screen widget showing your streak and today's malas
+• Share your streak and sankalpa milestones as a beautiful card
 May every chant bring you peace. 🙏
 ```
 

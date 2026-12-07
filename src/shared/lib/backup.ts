@@ -40,6 +40,8 @@ export function buildBackup(now = new Date()): Backup {
       animSpeed: s.animSpeed,
       sound: s.sound,
       reminderTime: s.reminderTime,
+      streakReminder: s.streakReminder,
+      festivalReminders: s.festivalReminders,
       dailyGoalMalas: s.dailyGoalMalas,
       roundChime: s.roundChime,
       pauseAfterRound: s.pauseAfterRound,

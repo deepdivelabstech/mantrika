@@ -21,6 +21,8 @@ const DEFAULT_SETTINGS: Settings = {
   animSpeed: 'steady',
   sound: 'silence',
   reminderTime: null,
+  streakReminder: true,
+  festivalReminders: true,
   dailyGoalMalas: DEFAULT_DAILY_GOAL_MALAS,
   roundChime: true,
   pauseAfterRound: false,
@@ -39,6 +41,8 @@ type SettingsStore = Settings & {
   setAnimSpeed: (speed: AnimSpeed) => void;
   setSound: (sound: SoundscapeId) => void;
   setReminderTime: (time: string | null) => void;
+  setStreakReminder: (on: boolean) => void;
+  setFestivalReminders: (on: boolean) => void;
   setDailyGoalMalas: (malas: number) => void;
   setRoundChime: (on: boolean) => void;
   setPauseAfterRound: (on: boolean) => void;
@@ -69,6 +73,8 @@ export const useSettingsStore = create<SettingsStore>()(
       setAnimSpeed: (animSpeed) => set({ animSpeed }),
       setSound: (sound) => set({ sound }),
       setReminderTime: (reminderTime) => set({ reminderTime }),
+      setStreakReminder: (streakReminder) => set({ streakReminder }),
+      setFestivalReminders: (festivalReminders) => set({ festivalReminders }),
       setDailyGoalMalas: (malas) => set({ dailyGoalMalas: clampGoalMalas(malas) }),
       setRoundChime: (roundChime) => set({ roundChime }),
       setPauseAfterRound: (pauseAfterRound) => set({ pauseAfterRound }),

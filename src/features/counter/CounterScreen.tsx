@@ -19,6 +19,9 @@ import {
 import { FocusTip } from '@/features/counter/components/FocusTip';
 import { MalaLoop } from '@/features/counter/components/MalaLoop';
 import { MantraPickerSheet } from '@/features/counter/components/MantraPickerSheet';
+import type { ShareMoment } from '@/features/counter/components/ShareCard';
+import { SharePrompt } from '@/features/counter/components/SharePrompt';
+import { ShareSheet } from '@/features/counter/components/ShareSheet';
 import {
   CELEBRATION_MS,
   milestoneText,
@@ -42,7 +45,7 @@ import {
 } from '@/shared/store/useProgressStore';
 import { useSettingsStore } from '@/shared/store/useSettingsStore';
 import { fontFamily, makeStyles, radius, spacing, typeScale, useColors } from '@/shared/theme';
-import { BEADS_PER_ROUND } from '@/shared/types/models';
+import { BEADS_PER_ROUND, type Mantra } from '@/shared/types/models';
 
 const beadImage = require('../../../assets/images/rudraksha-bead.png');
 
@@ -116,10 +119,18 @@ export function CounterScreen() {
   // Reaching the day's goal or a vow is when a rating ask feels natural; it
   // waits for the celebration so the two don't overlap.
   const reviewTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  // Milestones worth sharing get a brief "share this moment" pill once the
+  // celebration has played; tapping it opens the card preview.
+  const shareTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const [sharePrompt, setSharePrompt] = useState<{ id: number; moment: ShareMoment } | null>(null);
+  const [shareMoment, setShareMoment] = useState<ShareMoment | null>(null);
+  const dismissSharePrompt = useCallback(() => setSharePrompt(null), []);
+  const closeShareSheet = useCallback(() => setShareMoment(null), []);
   useEffect(
     () => () => {
       if (tipTimer.current) clearTimeout(tipTimer.current);
       if (reviewTimer.current) clearTimeout(reviewTimer.current);
+      if (shareTimer.current) clearTimeout(shareTimer.current);
     },
     [],
   );
@@ -169,7 +180,17 @@ export function CounterScreen() {
     const event = countBead();
     if (!event) return; // paused after a round
     if (event.milestone) setCelebration({ id: Date.now(), event });
-    if (event.roundCompleted && !focusDiscovered && !showTip && !tipTimer.current) {
+    const tipDue = event.roundCompleted && !focusDiscovered && !showTip && !tipTimer.current;
+    // The focus tip claims the top of the screen when it's due, so sharing waits for the next milestone.
+    const moment = tipDue ? null : shareMomentFor(event, current);
+    if (moment) {
+      if (shareTimer.current) clearTimeout(shareTimer.current);
+      shareTimer.current = setTimeout(() => {
+        shareTimer.current = null;
+        setSharePrompt({ id: Date.now(), moment });
+      }, CELEBRATION_MS);
+    }
+    if (tipDue) {
       tipTimer.current = setTimeout(() => {
         tipTimer.current = null;
         setShowTip(true);
@@ -337,7 +358,20 @@ export function CounterScreen() {
         />
 
         {showTip ? <FocusTip onTry={openFocus} onDismiss={dismissTip} /> : null}
+
+        {sharePrompt && !showTip ? (
+          <SharePrompt
+            key={sharePrompt.id}
+            onPress={() => {
+              setShareMoment(sharePrompt.moment);
+              setSharePrompt(null);
+            }}
+            onTimeout={dismissSharePrompt}
+          />
+        ) : null}
       </View>
+
+      <ShareSheet moment={shareMoment} onClose={closeShareSheet} />
 
       <MantraPickerSheet
         visible={sheetOpen}
@@ -349,6 +383,30 @@ export function CounterScreen() {
       />
     </ScreenContainer>
   );
+}
+
+/**
+ * The moment a tap is worth sharing, if any: streaks, vows and the day's goal
+ * always; a plain round only when it's the day's first, so long sessions
+ * aren't nagged every 108 beads.
+ */
+function shareMomentFor(event: BeadEvent, mantra: Mantra | undefined): ShareMoment | null {
+  switch (event.milestone) {
+    case 'streak':
+      return { kind: 'streak', value: event.streakMilestone ?? 0, mantra };
+    case 'sankalpa':
+      return {
+        kind: 'sankalpa',
+        value: useProgressStore.getState().sankalpa?.targetBeads ?? event.todayTotal,
+        mantra,
+      };
+    case 'goal':
+      return { kind: 'today', value: event.todayTotal, mantra };
+    case 'round':
+      return event.roundsToday === 1 ? { kind: 'today', value: event.todayTotal, mantra } : null;
+    default:
+      return null;
+  }
 }
 
 function scaledFont(fontSize: number, scale: number, lineHeight?: number) {

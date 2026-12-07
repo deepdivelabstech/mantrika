@@ -290,5 +290,319 @@
     "chant": "Waheguru",
     "description": "\"Wondrous Enlightener\" — the Sikh name of the Divine, repeated in simran (remembrance).",
     "category": "sikh"
+  },
+  {
+    "id": "shiva-gayatri",
+    "name": "Shiva Gayatri",
+    "deva": "ॐ तत्पुरुषाय विद्महे",
+    "chant": "Om Tatpurushaya Vidmahe",
+    "excerpt": "ॐ तत्पुरुषाय विद्महे महादेवाय धीमहि…",
+    "description": "The Gayatri of Shiva, chanted for awareness and the dissolving of ego.",
+    "category": "shiva"
+  },
+  {
+    "id": "om-namo-bhagavate-rudraya",
+    "name": "Om Namo Bhagavate Rudraya",
+    "deva": "ॐ नमो भगवते रुद्राय",
+    "chant": "Om Namo Bhagavate Rudraya",
+    "description": "A salutation to Rudra, the fierce and healing form of Shiva, for strength and protection.",
+    "category": "shiva"
+  },
+  {
+    "id": "karpura-gauram",
+    "name": "Karpura Gauram",
+    "deva": "कर्पूरगौरं करुणावतारं",
+    "chant": "Karpura Gauram Karunavataram",
+    "excerpt": "कर्पूरगौरं करुणावतारं संसारसारं भुजगेन्द्रहारम्…",
+    "description": "The aarti verse to Shiva, fair as camphor and compassion made form.",
+    "category": "shiva"
+  },
+  {
+    "id": "bam-bam-bhole",
+    "name": "Bam Bam Bhole",
+    "deva": "बम बम भोले",
+    "chant": "Bam Bam Bhole",
+    "description": "The joyful call of Shiva's devotees, sung on pilgrimage and during Shravan.",
+    "category": "shiva"
+  },
+  {
+    "id": "vishnu-gayatri",
+    "name": "Vishnu Gayatri",
+    "deva": "ॐ नारायणाय विद्महे",
+    "chant": "Om Narayanaya Vidmahe",
+    "excerpt": "ॐ नारायणाय विद्महे वासुदेवाय धीमहि…",
+    "description": "The Gayatri of Vishnu, chanted for clarity, balance and divine protection.",
+    "category": "vishnu"
+  },
+  {
+    "id": "shantakaram",
+    "name": "Shantakaram Bhujagashayanam",
+    "deva": "शान्ताकारं भुजगशयनं",
+    "chant": "Shantakaram Bhujagashayanam",
+    "excerpt": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं…",
+    "description": "A meditation verse on Vishnu resting on the cosmic serpent, chanted for a peaceful mind.",
+    "category": "vishnu"
+  },
+  {
+    "id": "om-lakshmi-narayanaya-namah",
+    "name": "Om Lakshmi Narayanaya Namah",
+    "deva": "ॐ लक्ष्मीनारायणाय नमः",
+    "chant": "Om Lakshmi Narayanaya Namah",
+    "description": "Honours Vishnu together with Lakshmi, for harmony and abundance in the home.",
+    "category": "vishnu"
+  },
+  {
+    "id": "hari-om",
+    "name": "Hari Om",
+    "deva": "हरि ॐ",
+    "chant": "Hari Om",
+    "description": "A short, ancient invocation joining Hari (Vishnu) with the primal sound Om.",
+    "category": "vishnu"
+  },
+  {
+    "id": "om-kleem-krishnaya-namah",
+    "name": "Om Kleem Krishnaya Namah",
+    "deva": "ॐ क्लीं कृष्णाय नमः",
+    "chant": "Om Kleem Krishnaya Namah",
+    "description": "Krishna's mantra with the seed sound Kleem, chanted for love and devotion.",
+    "category": "krishna"
+  },
+  {
+    "id": "krishna-gayatri",
+    "name": "Krishna Gayatri",
+    "deva": "ॐ देवकीनन्दनाय विद्महे",
+    "chant": "Om Devakinandanaya Vidmahe",
+    "excerpt": "ॐ देवकीनन्दनाय विद्महे वासुदेवाय धीमहि…",
+    "description": "The Gayatri of Krishna, son of Devaki, chanted for a heart turned toward the Divine.",
+    "category": "krishna"
+  },
+  {
+    "id": "shri-krishna-govinda",
+    "name": "Shri Krishna Govinda Hare Murare",
+    "deva": "श्रीकृष्ण गोविन्द हरे मुरारे",
+    "chant": "Shri Krishna Govinda Hare Murare",
+    "excerpt": "श्रीकृष्ण गोविन्द हरे मुरारे हे नाथ नारायण वासुदेव…",
+    "description": "A loving string of Krishna's names, sung in bhajans and kirtan.",
+    "category": "krishna"
+  },
+  {
+    "id": "jai-shri-ram",
+    "name": "Jai Shri Ram",
+    "deva": "जय श्री राम",
+    "chant": "Jai Shri Ram",
+    "description": "Victory to Lord Rama — a simple, heartfelt chant of devotion and courage.",
+    "category": "rama"
+  },
+  {
+    "id": "ram-naam",
+    "name": "Ram Naam",
+    "deva": "राम",
+    "chant": "Ram",
+    "description": "The single name of Rama, held by saints as complete in itself.",
+    "category": "rama"
+  },
+  {
+    "id": "shri-rama-rama-rameti",
+    "name": "Shri Rama Rama Rameti",
+    "deva": "श्रीराम राम रामेति",
+    "chant": "Shri Rama Rama Rameti",
+    "excerpt": "श्रीराम राम रामेति रमे रामे मनोरमे…",
+    "description": "Shiva's verse to Parvati: one name of Rama equals the thousand names of Vishnu.",
+    "category": "rama"
+  },
+  {
+    "id": "hanuman-chalisa-doha",
+    "name": "Shri Guru Charan Saroj Raj",
+    "deva": "श्रीगुरु चरन सरोज रज",
+    "chant": "Shri Guru Charan Saroj Raj",
+    "excerpt": "श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि…",
+    "description": "The opening doha of the Hanuman Chalisa, chanted to purify the mind before seeking Hanuman's grace.",
+    "category": "hanuman"
+  },
+  {
+    "id": "om-anjaneyaya-namah",
+    "name": "Om Anjaneyaya Namah",
+    "deva": "ॐ आञ्जनेयाय नमः",
+    "chant": "Om Anjaneyaya Namah",
+    "description": "A salutation to Hanuman, son of Anjana, for courage and steadfast devotion.",
+    "category": "hanuman"
+  },
+  {
+    "id": "manojavam",
+    "name": "Manojavam Marutatulyavegam",
+    "deva": "मनोजवं मारुततुल्यवेगं",
+    "chant": "Manojavam Marutatulyavegam",
+    "excerpt": "मनोजवं मारुततुल्यवेगं जितेन्द्रियं बुद्धिमतां वरिष्ठम्…",
+    "description": "A verse praising Hanuman's speed, mastery of the senses and wisdom.",
+    "category": "hanuman"
+  },
+  {
+    "id": "ganesha-gayatri",
+    "name": "Ganesha Gayatri",
+    "deva": "ॐ एकदन्ताय विद्महे",
+    "chant": "Om Ekadantaya Vidmahe",
+    "excerpt": "ॐ एकदन्ताय विद्महे वक्रतुण्डाय धीमहि…",
+    "description": "The Gayatri of Ganesha, chanted to clear obstacles and sharpen the intellect.",
+    "category": "ganesha"
+  },
+  {
+    "id": "om-shri-ganadhipataye-namah",
+    "name": "Om Shri Ganadhipataye Namah",
+    "deva": "ॐ श्री गणाधिपतये नमः",
+    "chant": "Om Shri Ganadhipataye Namah",
+    "description": "Honours Ganesha as lord of the ganas, invoked before any new beginning.",
+    "category": "ganesha"
+  },
+  {
+    "id": "ganpati-bappa-morya",
+    "name": "Ganpati Bappa Morya",
+    "deva": "गणपति बप्पा मोरया",
+    "chant": "Ganpati Bappa Morya",
+    "description": "The joyful call to Ganesha, beloved during Ganesh Chaturthi.",
+    "category": "ganesha"
+  },
+  {
+    "id": "ya-devi-sarva-bhuteshu",
+    "name": "Ya Devi Sarva Bhuteshu",
+    "deva": "या देवी सर्वभूतेषु",
+    "chant": "Ya Devi Sarva Bhuteshu",
+    "excerpt": "या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता…",
+    "description": "From the Devi Mahatmya: salutations to the Goddess who dwells in all beings as power.",
+    "category": "devi"
+  },
+  {
+    "id": "sarva-mangala-mangalye",
+    "name": "Sarva Mangala Mangalye",
+    "deva": "सर्वमङ्गलमाङ्गल्ये",
+    "chant": "Sarva Mangala Mangalye",
+    "excerpt": "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके…",
+    "description": "A prayer to Durga as the auspiciousness of all that is auspicious, chanted during Navratri.",
+    "category": "devi"
+  },
+  {
+    "id": "lakshmi-gayatri",
+    "name": "Lakshmi Gayatri",
+    "deva": "ॐ महालक्ष्म्यै च विद्महे",
+    "chant": "Om Mahalakshmyai Cha Vidmahe",
+    "excerpt": "ॐ महालक्ष्म्यै च विद्महे विष्णुपत्न्यै च धीमहि…",
+    "description": "The Gayatri of Lakshmi, chanted for prosperity, grace and contentment.",
+    "category": "devi"
+  },
+  {
+    "id": "saraswati-namastubhyam",
+    "name": "Saraswati Namastubhyam",
+    "deva": "सरस्वति नमस्तुभ्यं",
+    "chant": "Saraswati Namastubhyam",
+    "excerpt": "सरस्वति नमस्तुभ्यं वरदे कामरूपिणि…",
+    "description": "A prayer to Saraswati before study or any learning, for wisdom and success.",
+    "category": "devi"
+  },
+  {
+    "id": "om-annapurnayai-namah",
+    "name": "Om Annapurnayai Namah",
+    "deva": "ॐ अन्नपूर्णायै नमः",
+    "chant": "Om Annapurnayai Namah",
+    "description": "A salutation to Annapurna, the Mother who nourishes, often offered before meals.",
+    "category": "devi"
+  },
+  {
+    "id": "jai-mata-di",
+    "name": "Jai Mata Di",
+    "deva": "जय माता दी",
+    "chant": "Jai Mata Di",
+    "description": "Victory to the Mother — the pilgrim's call to Vaishno Devi and the Goddess in all her forms.",
+    "category": "devi"
+  },
+  {
+    "id": "om-sahana-vavatu",
+    "name": "Om Saha Navavatu",
+    "deva": "ॐ सह नाववतु",
+    "chant": "Om Saha Navavatu",
+    "excerpt": "ॐ सह नाववतु। सह नौ भुनक्तु…",
+    "description": "An Upanishadic peace prayer for teacher and student to learn together without discord.",
+    "category": "universal"
+  },
+  {
+    "id": "purnamadah",
+    "name": "Om Purnamadah Purnamidam",
+    "deva": "ॐ पूर्णमदः पूर्णमिदम्",
+    "chant": "Om Purnamadah Purnamidam",
+    "excerpt": "ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते…",
+    "description": "The Isha Upanishad invocation: that is whole, this is whole — wholeness remains.",
+    "category": "universal"
+  },
+  {
+    "id": "sarve-bhavantu-sukhinah",
+    "name": "Sarve Bhavantu Sukhinah",
+    "deva": "सर्वे भवन्तु सुखिनः",
+    "chant": "Sarve Bhavantu Sukhinah",
+    "excerpt": "सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः…",
+    "description": "A prayer that all beings be happy and free from illness.",
+    "category": "universal"
+  },
+  {
+    "id": "surya-beej-mantra",
+    "name": "Surya Beej Mantra",
+    "deva": "ॐ ह्रां ह्रीं ह्रौं सः सूर्याय नमः",
+    "chant": "Om Hraam Hreem Hraum Sah Suryaya Namah",
+    "description": "The seed mantra of the Sun, chanted on Sundays and at sunrise for vitality.",
+    "category": "universal"
+  },
+  {
+    "id": "om-som-somaya-namah",
+    "name": "Om Som Somaya Namah",
+    "deva": "ॐ सों सोमाय नमः",
+    "chant": "Om Som Somaya Namah",
+    "description": "The mantra of Chandra, the Moon, chanted on Mondays for a calm and steady mind.",
+    "category": "universal"
+  },
+  {
+    "id": "om-brim-brihaspataye-namah",
+    "name": "Om Brim Brihaspataye Namah",
+    "deva": "ॐ बृं बृहस्पतये नमः",
+    "chant": "Om Brim Brihaspataye Namah",
+    "description": "The mantra of Brihaspati (Jupiter), chanted on Thursdays for wisdom and guidance.",
+    "category": "universal"
+  },
+  {
+    "id": "om-sham-shanaishcharaya-namah",
+    "name": "Om Sham Shanaishcharaya Namah",
+    "deva": "ॐ शं शनैश्चराय नमः",
+    "chant": "Om Sham Shanaishcharaya Namah",
+    "description": "The mantra of Shani (Saturn), chanted on Saturdays for patience and discipline.",
+    "category": "universal"
+  },
+  {
+    "id": "om-gurave-namah",
+    "name": "Om Gurave Namah",
+    "deva": "ॐ गुरवे नमः",
+    "chant": "Om Gurave Namah",
+    "description": "A simple salutation to the guru, the remover of darkness.",
+    "category": "guru"
+  },
+  {
+    "id": "gate-gate-paragate",
+    "name": "Gate Gate Paragate",
+    "deva": "गते गते पारगते",
+    "chant": "Gate Gate Paragate",
+    "excerpt": "गते गते पारगते पारसंगते बोधि स्वाहा",
+    "description": "The Heart Sutra mantra: gone, gone beyond, gone altogether beyond — awakening!",
+    "category": "buddhist"
+  },
+  {
+    "id": "om-tare-tuttare",
+    "name": "Om Tare Tuttare Ture Soha",
+    "deva": "ॐ तारे तुत्तारे तुरे स्वाहा",
+    "chant": "Om Tare Tuttare Ture Soha",
+    "description": "The mantra of Green Tara, chanted for swift protection and freedom from fear.",
+    "category": "buddhist"
+  },
+  {
+    "id": "ik-onkar-satnam",
+    "name": "Ik Onkar Satnam",
+    "deva": "इक ओंकार सतनाम",
+    "chant": "Ik Onkar Satnam",
+    "description": "The opening of the Mool Mantar: One Creator, whose name is Truth.",
+    "category": "sikh"
   }
 ]

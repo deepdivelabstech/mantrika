@@ -24,7 +24,9 @@
     "focusLabel": "ध्यान",
     "focusTip": "आँखें बंद करके जप करें — पूरी स्क्रीन आपकी माला बन जाती है।",
     "focusTipTry": "आज़माएँ",
-    "focusTipDismiss": "ठीक है"
+    "focusTipDismiss": "ठीक है",
+    "streakMilestone": "लगातार {{count}} दिन",
+    "sharePrompt": "यह पल साझा करें"
   },
   "mantras": {
     "title": "पवित्र संग्रह",
@@ -130,6 +132,7 @@
     "change": "बदलें",
     "languageTitle": "भाषा",
     "languageDesc": "ऐप के लिए भाषा चुनें।",
+    "languageSwitched": "भाषा बदल गई",
     "langEn": "English",
     "langHi": "हिंदी",
     "appearanceTitle": "थीम",
@@ -192,7 +195,11 @@
     "adFreeAction": "देखें",
     "moreSoundsSummary": "{{count}} विशेष ध्वनियाँ · {{unlocked}} खुली",
     "closeSounds": "ध्वनियाँ बंद करें",
-    "done": "हो गया"
+    "done": "हो गया",
+    "streakReminderTitle": "क्रम सुरक्षा",
+    "streakReminderDesc": "यदि आज जप नहीं हुआ और आपका क्रम टूटने वाला है, तो शाम को एक कोमल याद।",
+    "festivalReminderTitle": "एकादशी व पर्व अनुस्मारक",
+    "festivalReminderDesc": "एकादशी, पूर्णिमा और प्रमुख पर्वों की सुबह, दिन के मंत्र के साथ याद।"
   },
   "common": {
     "loading": "लोड हो रहा है…",
@@ -254,5 +261,27 @@
   },
   "ads": {
     "badge": "विज्ञापन"
+  },
+  "reminders": {
+    "streakTitle": "आज रात {{count}} दिन का क्रम टूट जाएगा",
+    "streakBody": "एक माला भी आपकी साधना को अखंड रखती है। 🙏",
+    "festivalTitle": "आज {{name}} है",
+    "ekadashiBody": "श्री विष्णु का पावन दिन। आज {{mantra}} का जप करें।",
+    "purnimaBody": "पूर्णिमा: जप के लिए शुभ दिन। {{mantra}} का जप करें।",
+    "festivalBody": "{{mantra}} के जप से दिन मनाएँ।"
+  },
+  "share": {
+    "dialogTitle": "अपनी साधना साझा करें",
+    "streakLabel": "दिन की अखंड साधना",
+    "todayLabel": "आज के जप",
+    "sankalpaLabel": "जप · संकल्प पूर्ण",
+    "cta": "मंत्रिका पर मेरे साथ जप करें",
+    "store": "Google Play पर निःशुल्क · “Mantrika” खोजें",
+    "failed": "चित्र नहीं बन सका। कृपया फिर प्रयास करें।"
+  },
+  "widget": {
+    "streakLabel": "दिन का क्रम",
+    "malasToday": "आज {{done}}/{{goal}} माला",
+    "tapToChant": "जप शुरू करें"
   }
 }

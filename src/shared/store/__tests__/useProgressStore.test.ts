@@ -201,3 +201,26 @@ describe('restoreStreak', () => {
     expect(useProgressStore.getState().lastActiveDate).toBe('2026-01-10');
   });
 });
+
+describe('first tap of the day and streak milestones', () => {
+  const at = (iso: string) => new Date(`${iso}T09:00:00`);
+
+  it('flags only the first bead of a new day', () => {
+    useProgressStore.setState({ ...base, undoStack: [] });
+    const { tapBead } = useProgressStore.getState();
+    expect(tapBead(at('2026-01-11')).firstTapToday).toBe(true);
+    expect(tapBead(at('2026-01-11')).firstTapToday).toBe(false);
+  });
+
+  it('reports the streak milestone on the bead that reaches it', () => {
+    useProgressStore.setState({ ...base, streakDays: 6, undoStack: [] });
+    const { tapBead } = useProgressStore.getState();
+    expect(tapBead(at('2026-01-11')).streakMilestone).toBe(7);
+    expect(tapBead(at('2026-01-11')).streakMilestone).toBeNull();
+  });
+
+  it('reports no milestone for other streak lengths', () => {
+    useProgressStore.setState({ ...base, streakDays: 7, undoStack: [] });
+    expect(useProgressStore.getState().tapBead(at('2026-01-11')).streakMilestone).toBeNull();
+  });
+});

@@ -24,7 +24,9 @@
     "focusLabel": "Focus",
     "focusTip": "Chant with eyes closed — the whole screen becomes your mala.",
     "focusTipTry": "Try it",
-    "focusTipDismiss": "Got it"
+    "focusTipDismiss": "Got it",
+    "streakMilestone": "{{count}}-day streak",
+    "sharePrompt": "Share this moment"
   },
   "mantras": {
     "title": "Sacred Library",
@@ -130,6 +132,7 @@
     "change": "Change",
     "languageTitle": "Language",
     "languageDesc": "Choose the language for the app.",
+    "languageSwitched": "Language changed",
     "langEn": "English",
     "langHi": "हिंदी",
     "appearanceTitle": "Appearance",
@@ -192,7 +195,11 @@
     "adFreeAction": "Watch",
     "moreSoundsSummary": "{{count}} premium sounds · {{unlocked}} unlocked",
     "closeSounds": "Close soundscapes",
-    "done": "Done"
+    "done": "Done",
+    "streakReminderTitle": "Streak protection",
+    "streakReminderDesc": "A gentle evening nudge if you haven't chanted yet and your streak is about to end.",
+    "festivalReminderTitle": "Ekadashi & festival reminders",
+    "festivalReminderDesc": "A morning reminder on Ekadashi, Purnima and major festivals, with a mantra for the day."
   },
   "common": {
     "loading": "Loading…",
@@ -254,5 +261,27 @@
   },
   "ads": {
     "badge": "Ad"
+  },
+  "reminders": {
+    "streakTitle": "{{count}}-day streak ends tonight",
+    "streakBody": "Even one mala keeps your sadhana unbroken. 🙏",
+    "festivalTitle": "Today is {{name}}",
+    "ekadashiBody": "A sacred day for Vishnu. Chant {{mantra}} today.",
+    "purnimaBody": "Full moon: an auspicious day for japa. Chant {{mantra}}.",
+    "festivalBody": "Mark the day with {{mantra}}."
+  },
+  "share": {
+    "dialogTitle": "Share your sadhana",
+    "streakLabel": "days of unbroken sadhana",
+    "todayLabel": "chants today",
+    "sankalpaLabel": "chants · sankalpa fulfilled",
+    "cta": "Chant with me on Mantrika",
+    "store": "Free on Google Play · search “Mantrika”",
+    "failed": "Couldn't create the image. Please try again."
+  },
+  "widget": {
+    "streakLabel": "day streak",
+    "malasToday": "{{done}}/{{goal}} malas today",
+    "tapToChant": "Tap to chant"
   }
 }

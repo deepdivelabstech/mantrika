@@ -61,6 +61,8 @@ export type Settings = {
   animSpeed: AnimSpeed;
   sound: SoundscapeId;
   reminderTime: string | null; // 'HH:mm' | null
+  streakReminder: boolean; // evening nudge when a 2+ day streak is about to lapse
+  festivalReminders: boolean; // Ekadashi, Purnima and festival morning reminders
   dailyGoalMalas: number; // daily sankalpa, in full rounds of BEADS_PER_ROUND
   roundChime: boolean;
   pauseAfterRound: boolean;

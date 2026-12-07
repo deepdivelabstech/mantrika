@@ -36,7 +36,14 @@ export type TapResult = {
   /** All beads counted today, across mantras and rounds. */
   todayTotal: number;
   sankalpaCompleted: boolean;
+  /** The day's first bead: the streak just moved, so reminders and widgets need a refresh. */
+  firstTapToday: boolean;
+  /** Set on the bead that carries the streak to a celebrated length (7, 21 or 108 days). */
+  streakMilestone: StreakMilestone | null;
 };
+
+export const STREAK_MILESTONES = [7, 21, 108] as const;
+export type StreakMilestone = (typeof STREAK_MILESTONES)[number];
 
 export type NewSankalpa = Pick<Sankalpa, 'mantraId' | 'targetBeads' | 'days'>;
 
@@ -106,6 +113,7 @@ export const useProgressStore = create<ProgressStore>()(
         const today = toLocalDateString(now);
         const mantraId = state.currentMantraId;
         const dayRolledOver = state.lastActiveDate !== '' && state.lastActiveDate !== today;
+        const firstTapToday = state.lastActiveDate !== today;
         const beadsBase = dayRolledOver ? 0 : state.beadsToday;
         const roundsBase = dayRolledOver ? 0 : state.roundsToday;
 
@@ -152,6 +160,11 @@ export const useProgressStore = create<ProgressStore>()(
           roundsToday,
           todayTotal: dayTotal(dailyLog[today]),
           sankalpaCompleted: countsForVow && sankalpa!.count === sankalpa!.targetBeads,
+          firstTapToday,
+          streakMilestone:
+            firstTapToday && (STREAK_MILESTONES as readonly number[]).includes(streak.streakDays)
+              ? (streak.streakDays as StreakMilestone)
+              : null,
         };
       },
       undoLastBead: () => {

@@ -4,6 +4,7 @@ import React, { useMemo } from 'react';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
+import { navigationRef } from '@/app/navigationRef';
 import i18n from '@/shared/i18n';
 import { useColors, useIsDark } from '@/shared/theme';
 
@@ -30,7 +31,9 @@ export function AppProviders({ children }: { children: React.ReactNode }) {
     <GestureHandlerRootView style={{ flex: 1 }}>
       <SafeAreaProvider>
         <I18nextProvider i18n={i18n}>
-          <NavigationContainer theme={navTheme}>{children}</NavigationContainer>
+          <NavigationContainer ref={navigationRef} theme={navTheme}>
+            {children}
+          </NavigationContainer>
         </I18nextProvider>
       </SafeAreaProvider>
     </GestureHandlerRootView>

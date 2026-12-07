@@ -13,7 +13,7 @@ export default ({ config }: ConfigContext): ExpoConfig => {
     ...config,
     name: isProd ? 'Mantrika' : `Mantrika (${profile})`,
     slug: 'mantrika',
-    version: '1.1.0',
+    version: '1.2.0',
     orientation: 'portrait',
     icon: './assets/icon.png',
     userInterfaceStyle: 'automatic',
@@ -57,6 +57,7 @@ export default ({ config }: ConfigContext): ExpoConfig => {
         },
       ],
       'expo-localization',
+      'expo-sharing',
       ['expo-audio', { microphonePermission: false, recordAudioAndroid: false }],
       '@react-native-community/datetimepicker',
       [
@@ -76,6 +77,31 @@ export default ({ config }: ConfigContext): ExpoConfig => {
           iosAppId: process.env.ADMOB_IOS_APP_ID ?? 'ca-app-pub-3940256099942544~1458002511',
           // Hold measurement until the UMP consent flow in src/app/ads.ts has run.
           delayAppMeasurementInit: true,
+        },
+      ],
+      [
+        // Android home-screen widget (streak + today's malas); drawn by src/widget.
+        'react-native-android-widget',
+        {
+          fonts: [
+            './node_modules/@expo-google-fonts/newsreader/400Regular/Newsreader_400Regular.ttf',
+            './node_modules/@expo-google-fonts/manrope/600SemiBold/Manrope_600SemiBold.ttf',
+            './node_modules/@expo-google-fonts/manrope/700Bold/Manrope_700Bold.ttf',
+          ],
+          widgets: [
+            {
+              name: 'Streak',
+              label: 'Mantrika streak',
+              description: "Your japa streak and today's malas",
+              minWidth: '110dp',
+              minHeight: '110dp',
+              targetCellWidth: 2,
+              targetCellHeight: 2,
+              resizeMode: 'horizontal|vertical',
+              // 30 min, the Android minimum: enough to roll the day over at midnight.
+              updatePeriodMillis: 1800000,
+            },
+          ],
         },
       ],
     ],

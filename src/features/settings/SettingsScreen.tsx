@@ -4,6 +4,8 @@ import { Alert, Platform, Pressable, ScrollView, Text, View } from 'react-native
 import { useTranslation } from 'react-i18next';
 
 import { showAdPrivacyOptions, useAdsConsentStore } from '@/app/ads';
+import { switchLanguage } from '@/app/LanguageTransition';
+import { refreshFestivalReminders, refreshStreakReminder } from '@/app/reminders';
 import { AdFreeCard } from '@/features/settings/components/AdFreeCard';
 import { BackupCard } from '@/features/settings/components/BackupCard';
 import { IconRow } from '@/features/settings/components/IconRow';
@@ -275,7 +277,7 @@ export function SettingsScreen() {
             <PillGrid
               columns={2}
               value={settings.lang}
-              onChange={settings.setLang}
+              onChange={switchLanguage}
               options={[
                 { value: 'en', label: t('settings.langEn') },
                 { value: 'hi', label: t('settings.langHi') },
@@ -308,6 +310,42 @@ export function SettingsScreen() {
 
         <SettingsCard style={styles.card}>
           <ReminderRow time={settings.reminderTime} onChange={settings.setReminderTime} />
+        </SettingsCard>
+
+        <SettingsCard style={styles.stackedCard}>
+          <IconRow
+            icon={<ProgressTabIcon color={colors.maroon} />}
+            title={t('settings.streakReminderTitle')}
+            description={t('settings.streakReminderDesc')}
+            control={
+              <ToggleSwitch
+                value={settings.streakReminder}
+                onChange={(on) => {
+                  settings.setStreakReminder(on);
+                  refreshStreakReminder({ ask: on });
+                }}
+                accessibilityLabel={t('settings.streakReminderTitle')}
+              />
+            }
+          />
+        </SettingsCard>
+
+        <SettingsCard style={styles.stackedCard}>
+          <IconRow
+            icon={<StarIcon color={colors.maroon} />}
+            title={t('settings.festivalReminderTitle')}
+            description={t('settings.festivalReminderDesc')}
+            control={
+              <ToggleSwitch
+                value={settings.festivalReminders}
+                onChange={(on) => {
+                  settings.setFestivalReminders(on);
+                  refreshFestivalReminders({ ask: on });
+                }}
+                accessibilityLabel={t('settings.festivalReminderTitle')}
+              />
+            }
+          />
         </SettingsCard>
 
         <Text style={styles.sectionLabel}>{t('settings.yourData')}</Text>

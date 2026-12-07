@@ -98,6 +98,8 @@ export function milestoneText(event: BeadEvent, t: TFn): { title: string; subtit
         title: t('counter.sankalpaDone'),
         subtitle: event.roundCompleted ? round : undefined,
       };
+    case 'streak':
+      return { title: t('counter.streakMilestone', { count: event.streakMilestone ?? 0 }) };
     case 'goal':
       return { title: t('counter.goalReached'), subtitle: round };
     default:
